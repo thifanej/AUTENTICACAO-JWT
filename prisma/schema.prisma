@@ -27,6 +27,7 @@ model Aluno {
   nome     String  @db.VarChar(100)
   idade    Int
   email    String  @unique @db.VarChar(150)
+  senha    String  @db.VarChar(255)
   telefone String? @db.VarChar(20)
   cursoId  Int
   curso    Curso   @relation(fields: [cursoId], references: [id])
